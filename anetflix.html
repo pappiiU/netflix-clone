@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+     * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(zjgs096khv591.jpg);
+  color: white;
+}
+
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url('https://assets.nflxext.com/ffe/siteui/vlv3/2d0f5d9e-c2fc-4dc0-a491-0dd3cbe65eeb/7e293b0a-2d50-46cf-991a-13e11adbf63f/NG-en-20230717-popsignuptwoweeks-perspective_alpha_website_small.jpg')
+    center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.email-form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.email-form input {
+  padding: 12px;
+  width: 300px;
+  border: none;
+  border-radius: 2px;
+  font-size: 1rem;
+}
+
+.email-form button {
+  padding: 12px 20px;
+  background-color: rgb(255, 255, 255);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.curve {
+  height: 40px;
+  background: rgb(251, 0, 0);
+  border-top-left-radius: 100% 80px;
+  border-top-right-radius: 100% 80px;
+  margin-top: -20px;
+}
+
+.trending {
+  padding: 40px 20px;
+  background-color: black;
+}
+
+.trending h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.movies {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.movies img {
+  width: 150px;
+  border-radius: 8px;
+}
+
+  </style>
+ 
+</head>
+<body>
+  <div class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Unlimited movies, TV shows, and more</h1>
+      <p>Starts at ₦2,500. Cancel anytime.</p>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+      <div class="email-form">
+        <input type="email" placeholder="Email address" />
+        <button>Get Started ></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="curve"></div>
+
+  <section class="trending">
+    <h2>Trending Now</h2>
+    <div class="movies">
+      <img src="https://via.placeholder.com/150x200?text=Squid+Game" alt="Movie 1" />
+      <img src="https://via.placeholder.com/150x200?text=Movie+2" alt="Movie 2" />
+      <img src="https://via.placeholder.com/150x200?text=Movie+3" alt="Movie 3" />
+      <img src="https://via.placeholder.com/150x200?text=Movie+4" alt="Movie 4" />
+    </div>
+  </section>
+</body>
+</html>
